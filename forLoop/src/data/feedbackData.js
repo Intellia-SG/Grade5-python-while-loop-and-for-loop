@@ -1,0 +1,16 @@
+export const CORE_FEEDBACK_MESSAGES = {
+  wonder_correct: 'Awesome discovery, Explorer! You mastered another part of the cupcake for-loop quest!',
+  wonder_wrong: 'Look closely at Byte’s cupcake tray and the turn counter! Try testing that again!',
+  practice_correct: 'Sweet! Byte followed your for loop turn by turn!',
+  practice_boss_hit: 'Direct hit! Your fixed-count loop outsmarted the Mixed-Up Bakery Bot!',
+  practice_wrong: 'Not quite yet — count how many turns range() or the cupcake list makes!',
+  practice_timeout: 'Time ran out on that round! Count the turns carefully and try again.',
+  practice_streak_3: 'Three in a row! Your for-loop counting skills are glowing!',
+  practice_streak_5: 'Five streak! You are a Grade 5 cupcake loop pro!',
+  practice_out_of_hearts: 'Out of hearts for this run! Byte is recharging at the bakery counter — try again!',
+  completion_world_completed: 'Level cleared! You earned stars in Byte’s Cupcake Quest!',
+  achievement_boss_victory: 'Incredible! You cleared the Final Bakery Boss and unlocked the For Loop Master path!',
+  reflect_recap_correct: 'Spot on! You explained that for-loop rule clearly!',
+  reflect_recap_wrong: 'Good try! Think about knowing the exact number of turns before the loop starts.',
+  reflect_done: 'Congratulations! You are officially a Grade 5 Python For Loop Master!',
+};

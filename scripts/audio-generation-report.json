@@ -1,0 +1,6367 @@
+{
+  "generatedAt": "2026-12-17T12:16:28.372Z",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "modelId": "eleven_multilingual_v2",
+  "totalInventory": 909,
+  "skippedValid": 1,
+  "succeeded": [
+    {
+      "moduleId": "while-loop",
+      "phase": "wonder",
+      "contentId": "wonder_1_reveal",
+      "publicPath": "/audio/while-loop/wonder/explanation_01.mp3",
+      "bytes": 57721
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "wonder",
+      "contentId": "wonder_1_intro",
+      "publicPath": "/audio/while-loop/wonder/instruction_01.mp3",
+      "bytes": 89486
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "wonder",
+      "contentId": "wonder_2_intro",
+      "publicPath": "/audio/while-loop/wonder/instruction_02.mp3",
+      "bytes": 81127
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "wonder",
+      "contentId": "wonder_2_reveal",
+      "publicPath": "/audio/while-loop/wonder/explanation_02.mp3",
+      "bytes": 77783
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "wonder",
+      "contentId": "wonder_3_intro",
+      "publicPath": "/audio/while-loop/wonder/instruction_03.mp3",
+      "bytes": 84888
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "wonder",
+      "contentId": "wonder_3_reveal",
+      "publicPath": "/audio/while-loop/wonder/explanation_03.mp3",
+      "bytes": 81127
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "wonder",
+      "contentId": "wonder_4_intro",
+      "publicPath": "/audio/while-loop/wonder/instruction_04.mp3",
+      "bytes": 79873
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "wonder",
+      "contentId": "wonder_4_reveal",
+      "publicPath": "/audio/while-loop/wonder/explanation_04.mp3",
+      "bytes": 67334
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_1_bubble",
+      "publicPath": "/audio/while-loop/story/story_dialogue_01.mp3",
+      "bytes": 92412
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_1_body",
+      "publicPath": "/audio/while-loop/story/story_scene_01.mp3",
+      "bytes": 136297
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_2_bubble",
+      "publicPath": "/audio/while-loop/story/story_dialogue_02.mp3",
+      "bytes": 92412
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_2_body",
+      "publicPath": "/audio/while-loop/story/story_scene_02.mp3",
+      "bytes": 132536
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_3_bubble",
+      "publicPath": "/audio/while-loop/story/story_dialogue_03.mp3",
+      "bytes": 88650
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_3_body",
+      "publicPath": "/audio/while-loop/story/story_scene_03.mp3",
+      "bytes": 146746
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_4_bubble",
+      "publicPath": "/audio/while-loop/story/story_dialogue_04.mp3",
+      "bytes": 70260
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_4_body",
+      "publicPath": "/audio/while-loop/story/story_scene_04.mp3",
+      "bytes": 148836
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_5_bubble",
+      "publicPath": "/audio/while-loop/story/story_dialogue_05.mp3",
+      "bytes": 71096
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_5_body",
+      "publicPath": "/audio/while-loop/story/story_scene_05.mp3",
+      "bytes": 156359
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_6_bubble",
+      "publicPath": "/audio/while-loop/story/story_dialogue_06.mp3",
+      "bytes": 98263
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_6_body",
+      "publicPath": "/audio/while-loop/story/story_scene_06.mp3",
+      "bytes": 148836
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_7_bubble",
+      "publicPath": "/audio/while-loop/story/story_dialogue_07.mp3",
+      "bytes": 99099
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_7_body",
+      "publicPath": "/audio/while-loop/story/story_scene_07.mp3",
+      "bytes": 171824
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_8_bubble",
+      "publicPath": "/audio/while-loop/story/story_dialogue_08.mp3",
+      "bytes": 78201
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "slide_8_body",
+      "publicPath": "/audio/while-loop/story/story_scene_08.mp3",
+      "bytes": 127520
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_1_main",
+      "publicPath": "/audio/while-loop/story/explanation_01.mp3",
+      "bytes": 152598
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_2_main",
+      "publicPath": "/audio/while-loop/story/explanation_02.mp3",
+      "bytes": 254580
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_3_main",
+      "publicPath": "/audio/while-loop/story/explanation_03.mp3",
+      "bytes": 244131
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_4_main",
+      "publicPath": "/audio/while-loop/story/explanation_04.mp3",
+      "bytes": 202335
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_5_main",
+      "publicPath": "/audio/while-loop/story/explanation_05.mp3",
+      "bytes": 312258
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_6_main",
+      "publicPath": "/audio/while-loop/story/explanation_06.mp3",
+      "bytes": 242459
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_7_main",
+      "publicPath": "/audio/while-loop/story/explanation_07.mp3",
+      "bytes": 382893
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_8_main",
+      "publicPath": "/audio/while-loop/story/explanation_08.mp3",
+      "bytes": 331902
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "simulate",
+      "contentId": "station_tank",
+      "publicPath": "/audio/while-loop/simulate/instruction_station_01.mp3",
+      "bytes": 137969
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "story",
+      "contentId": "lesson_9_main",
+      "publicPath": "/audio/while-loop/story/explanation_09.mp3",
+      "bytes": 245385
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "simulate",
+      "contentId": "station_countdown",
+      "publicPath": "/audio/while-loop/simulate/instruction_station_02.mp3",
+      "bytes": 145074
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "simulate",
+      "contentId": "station_repair",
+      "publicPath": "/audio/while-loop/simulate/instruction_station_03.mp3",
+      "bytes": 132536
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "simulate",
+      "contentId": "project_dice",
+      "publicPath": "/audio/while-loop/simulate/instruction_project_01.mp3",
+      "bytes": 158449
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "simulate",
+      "contentId": "project_billing",
+      "publicPath": "/audio/while-loop/simulate/instruction_project_02.mp3",
+      "bytes": 149672
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w1_q1.mp3",
+      "bytes": 36823
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "simulate",
+      "contentId": "project_quiz",
+      "publicPath": "/audio/while-loop/simulate/instruction_project_03.mp3",
+      "bytes": 187706
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w1_q1_a.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w1_q1_b.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w1_q1_c.mp3",
+      "bytes": 42674
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w1_q1_d.mp3",
+      "bytes": 30972
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w1_q1.mp3",
+      "bytes": 67752
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q1_1.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q1_2.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w1_q2.mp3",
+      "bytes": 76947
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w1_q2_a.mp3",
+      "bytes": 49362
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w1_q2_b.mp3",
+      "bytes": 43510
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w1_q2_c.mp3",
+      "bytes": 31390
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w1_q2_d.mp3",
+      "bytes": 34315
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w1_q2.mp3",
+      "bytes": 87814
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q2_1.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q2_2.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w1_q3.mp3",
+      "bytes": 119997
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w1_q3_a.mp3",
+      "bytes": 50198
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w1_q3_b.mp3",
+      "bytes": 30136
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w1_q3_c.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w1_q3_d.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w1_q3.mp3",
+      "bytes": 92412
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q3_1.mp3",
+      "bytes": 64408
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q3_2.mp3",
+      "bytes": 91576
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w1_q4.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w1_q4_a.mp3",
+      "bytes": 18851
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w1_q4_b.mp3",
+      "bytes": 19687
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w1_q4_c.mp3",
+      "bytes": 18851
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w1_q4_d.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w1_q4.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q4_1.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q4_2.mp3",
+      "bytes": 61901
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w1_q5.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w1_q5_a.mp3",
+      "bytes": 44764
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w1_q5_b.mp3",
+      "bytes": 43510
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w1_q5_c.mp3",
+      "bytes": 29300
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w1_q5_d.mp3",
+      "bytes": 39749
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w1_q5.mp3",
+      "bytes": 74439
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q5_1.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w1_q5_2.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w2_q1.mp3",
+      "bytes": 73185
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w2_q1_a.mp3",
+      "bytes": 8402
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w2_q1_b.mp3",
+      "bytes": 12163
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w2_q1_c.mp3",
+      "bytes": 13835
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w2_q1_d.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q1_1.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w2_q1.mp3",
+      "bytes": 91158
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q1_2.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w2_q2.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w2_q2_c.mp3",
+      "bytes": 11327
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w2_q2_d.mp3",
+      "bytes": 13835
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q2_1.mp3",
+      "bytes": 25538
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w2_q2.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q2_2.mp3",
+      "bytes": 76947
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w2_q3.mp3",
+      "bytes": 114145
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w2_q3_a.mp3",
+      "bytes": 33897
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w2_q3_b.mp3",
+      "bytes": 31390
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w2_q3_c.mp3",
+      "bytes": 30136
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w2_q3_d.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w2_q3.mp3",
+      "bytes": 93247
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q3_1.mp3",
+      "bytes": 49362
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q3_2.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w2_q4.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w2_q4_a.mp3",
+      "bytes": 20941
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w2_q4_b.mp3",
+      "bytes": 19687
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w2_q4_c.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w2_q4_d.mp3",
+      "bytes": 19687
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w2_q4.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q4_1.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q4_2.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w2_q5.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w2_q5_a.mp3",
+      "bytes": 19687
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w2_q5_c.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w2_q5_b.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w2_q5_d.mp3",
+      "bytes": 22612
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w2_q5.mp3",
+      "bytes": 102025
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q5_1.mp3",
+      "bytes": 49362
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w2_q5_2.mp3",
+      "bytes": 42674
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w3_q1.mp3",
+      "bytes": 41003
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w3_q1_a.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w3_q1_b.mp3",
+      "bytes": 52287
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w3_q1_d.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w3_q1_c.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q1_1.mp3",
+      "bytes": 71514
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w3_q1.mp3",
+      "bytes": 115399
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q1_2.mp3",
+      "bytes": 93247
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w3_q2.mp3",
+      "bytes": 39749
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w3_q2_a.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w3_q2_b.mp3",
+      "bytes": 30972
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w3_q2_c.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w3_q2_d.mp3",
+      "bytes": 29300
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w3_q2.mp3",
+      "bytes": 79873
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q2_1.mp3",
+      "bytes": 56049
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q2_2.mp3",
+      "bytes": 58975
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w3_q3.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w3_q3_a.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w3_q3_b.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w3_q3_c.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w3_q3_d.mp3",
+      "bytes": 20523
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w3_q3.mp3",
+      "bytes": 102025
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q3_1.mp3",
+      "bytes": 79873
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q3_2.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w3_q4.mp3",
+      "bytes": 31390
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w3_q4_a.mp3",
+      "bytes": 25538
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w3_q4_b.mp3",
+      "bytes": 20523
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w3_q4_c.mp3",
+      "bytes": 15925
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w3_q4_d.mp3",
+      "bytes": 21776
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w3_q4.mp3",
+      "bytes": 114145
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q4_1.mp3",
+      "bytes": 35987
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q4_2.mp3",
+      "bytes": 101189
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w3_q5.mp3",
+      "bytes": 50198
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w3_q5_a.mp3",
+      "bytes": 41003
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w3_q5_b.mp3",
+      "bytes": 35987
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w3_q5_c.mp3",
+      "bytes": 44764
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w3_q5_d.mp3",
+      "bytes": 57721
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w3_q5.mp3",
+      "bytes": 67752
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q5_1.mp3",
+      "bytes": 67752
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w4_q1.mp3",
+      "bytes": 55213
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w3_q5_2.mp3",
+      "bytes": 111638
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w4_q1_a.mp3",
+      "bytes": 26374
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w4_q1_b.mp3",
+      "bytes": 24702
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w4_q1_d.mp3",
+      "bytes": 36823
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w4_q1.mp3",
+      "bytes": 146746
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q1_1.mp3",
+      "bytes": 71514
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q1_2.mp3",
+      "bytes": 158031
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w4_q2.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w4_q2_a.mp3",
+      "bytes": 12163
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w4_q2_b.mp3",
+      "bytes": 12163
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w4_q2_c.mp3",
+      "bytes": 18015
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w4_q2_d.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q2_1.mp3",
+      "bytes": 71096
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w4_q2.mp3",
+      "bytes": 81127
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w4_q3.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q2_2.mp3",
+      "bytes": 134207
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w4_q3_a.mp3",
+      "bytes": 10910
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w4_q3_b.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w4_q3_c.mp3",
+      "bytes": 5476
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w4_q3_d.mp3",
+      "bytes": 10074
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w4_q3.mp3",
+      "bytes": 87396
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q3_1.mp3",
+      "bytes": 107458
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q3_2.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w4_q4.mp3",
+      "bytes": 64408
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w4_q4_a.mp3",
+      "bytes": 10074
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w4_q4_d.mp3",
+      "bytes": 11327
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w4_q4.mp3",
+      "bytes": 140059
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q4_1.mp3",
+      "bytes": 61901
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w4_q5.mp3",
+      "bytes": 35987
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q4_2.mp3",
+      "bytes": 129610
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w4_q5_a.mp3",
+      "bytes": 28464
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w4_q5_b.mp3",
+      "bytes": 27628
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w4_q5_d.mp3",
+      "bytes": 12163
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w4_q5_c.mp3",
+      "bytes": 15089
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w4_q5.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q5_1.mp3",
+      "bytes": 43510
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w5_q1.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w4_q5_2.mp3",
+      "bytes": 88650
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w5_q1_a.mp3",
+      "bytes": 64826
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w5_q1_b.mp3",
+      "bytes": 61901
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w5_q1_c.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w5_q1_d.mp3",
+      "bytes": 22612
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q1_1.mp3",
+      "bytes": 78201
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w5_q1.mp3",
+      "bytes": 103696
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q1_2.mp3",
+      "bytes": 41003
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w5_q2.mp3",
+      "bytes": 44346
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w5_q2_a.mp3",
+      "bytes": 27628
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w5_q2_b.mp3",
+      "bytes": 38077
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w5_q2_c.mp3",
+      "bytes": 31390
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w5_q2_d.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q2_1.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w5_q2.mp3",
+      "bytes": 137133
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w5_q3.mp3",
+      "bytes": 44346
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q2_2.mp3",
+      "bytes": 111638
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w5_q3_b.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w5_q3_a.mp3",
+      "bytes": 25538
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w5_q3_c.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w5_q3_d.mp3",
+      "bytes": 20523
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q3_1.mp3",
+      "bytes": 44346
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w5_q3.mp3",
+      "bytes": 97009
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q3_2.mp3",
+      "bytes": 64408
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w5_q4.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w5_q4_a.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w5_q4_b.mp3",
+      "bytes": 18851
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w5_q4_c.mp3",
+      "bytes": 37659
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w5_q4_d.mp3",
+      "bytes": 28464
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w5_q4.mp3",
+      "bytes": 64408
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q4_2.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q4_1.mp3",
+      "bytes": 208186
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w5_q5.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w5_q5_a.mp3",
+      "bytes": 87396
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w5_q5_b.mp3",
+      "bytes": 28464
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w5_q5_c.mp3",
+      "bytes": 24702
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w5_q5_d.mp3",
+      "bytes": 31390
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q5_1.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w5_q5.mp3",
+      "bytes": 146746
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w5_q5_2.mp3",
+      "bytes": 90322
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w6_q1.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w6_q1_c.mp3",
+      "bytes": 20523
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w6_q1_d.mp3",
+      "bytes": 18015
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q1_1.mp3",
+      "bytes": 52287
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w6_q1.mp3",
+      "bytes": 134625
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q1_2.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w6_q2.mp3",
+      "bytes": 91576
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w6_q2_a.mp3",
+      "bytes": 20941
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w6_q2_d.mp3",
+      "bytes": 20941
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w6_q2.mp3",
+      "bytes": 132536
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q2_1.mp3",
+      "bytes": 106622
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q2_2.mp3",
+      "bytes": 156359
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w6_q3.mp3",
+      "bytes": 58975
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w6_q3_c.mp3",
+      "bytes": 10910
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w6_q3.mp3",
+      "bytes": 90322
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q3_1.mp3",
+      "bytes": 109548
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q3_2.mp3",
+      "bytes": 54377
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w6_q4.mp3",
+      "bytes": 71096
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w6_q4_a.mp3",
+      "bytes": 76947
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w6_q4_b.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w6_q4_d.mp3",
+      "bytes": 28464
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w6_q4_c.mp3",
+      "bytes": 70260
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q4_1.mp3",
+      "bytes": 49362
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w6_q4.mp3",
+      "bytes": 142985
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q4_2.mp3",
+      "bytes": 97845
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w6_q5.mp3",
+      "bytes": 54377
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w6_q5_b.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w6_q5_a.mp3",
+      "bytes": 75275
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w6_q5_c.mp3",
+      "bytes": 20523
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w6_q5_d.mp3",
+      "bytes": 27628
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w6_q5.mp3",
+      "bytes": 96173
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q5_1.mp3",
+      "bytes": 75275
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w7_q1.mp3",
+      "bytes": 59811
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w6_q5_2.mp3",
+      "bytes": 71096
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w7_q1_b.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w7_q1_a.mp3",
+      "bytes": 41838
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w7_q1_c.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w7_q1_d.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q1_1.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w7_q1.mp3",
+      "bytes": 109548
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q1_2.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w7_q2.mp3",
+      "bytes": 66498
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w7_q2_b.mp3",
+      "bytes": 21776
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w7_q2_a.mp3",
+      "bytes": 76111
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w7_q2_c.mp3",
+      "bytes": 45600
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w7_q2.mp3",
+      "bytes": 92412
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q2_1.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q2_2.mp3",
+      "bytes": 141313
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w7_q3.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w7_q3_a.mp3",
+      "bytes": 35151
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w7_q3_b.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w7_q3_c.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w7_q3_d.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w7_q3.mp3",
+      "bytes": 87814
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q3_2.mp3",
+      "bytes": 62736
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q3_1.mp3",
+      "bytes": 76111
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w7_q4.mp3",
+      "bytes": 56049
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w7_q4_a.mp3",
+      "bytes": 66498
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w7_q4_b.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w7_q4_c.mp3",
+      "bytes": 50198
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w7_q4_d.mp3",
+      "bytes": 35151
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w7_q4.mp3",
+      "bytes": 107458
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q4_1.mp3",
+      "bytes": 77783
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q4_2.mp3",
+      "bytes": 65662
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w7_q5.mp3",
+      "bytes": 67334
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w7_q5_a.mp3",
+      "bytes": 26374
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w7_q5_b.mp3",
+      "bytes": 24702
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w7_q5_c.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w7_q5_d.mp3",
+      "bytes": 20941
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w7_q5.mp3",
+      "bytes": 127520
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q5_1.mp3",
+      "bytes": 102861
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w7_q5_2.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w8_q1.mp3",
+      "bytes": 89486
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w8_q1.mp3",
+      "bytes": 172660
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q1_1.mp3",
+      "bytes": 76111
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q1_2.mp3",
+      "bytes": 127520
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w8_q2.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q2_1.mp3",
+      "bytes": 89486
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w8_q2.mp3",
+      "bytes": 132536
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q2_2.mp3",
+      "bytes": 64408
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w8_q3.mp3",
+      "bytes": 77783
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w8_q3.mp3",
+      "bytes": 114145
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q3_1.mp3",
+      "bytes": 97009
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w8_q4.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q3_2.mp3",
+      "bytes": 99099
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w8_q4_a.mp3",
+      "bytes": 30136
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w8_q4_c.mp3",
+      "bytes": 35987
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w8_q4_d.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w8_q4.mp3",
+      "bytes": 94501
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q4_1.mp3",
+      "bytes": 44346
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q4_2.mp3",
+      "bytes": 62736
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w8_q5.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w8_q5.mp3",
+      "bytes": 119997
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q5_1.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w9_q1.mp3",
+      "bytes": 44764
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w8_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w8_q5_2.mp3",
+      "bytes": 62736
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w9_q1_b.mp3",
+      "bytes": 25538
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w9_q1_a.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w9_q1_d.mp3",
+      "bytes": 26374
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w9_q1_c.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q1_1.mp3",
+      "bytes": 51034
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w9_q1.mp3",
+      "bytes": 102025
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q1_2.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w9_q2.mp3",
+      "bytes": 81127
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w9_q2_a.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w9_q2_c.mp3",
+      "bytes": 6312
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w9_q2.mp3",
+      "bytes": 97845
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q2_1.mp3",
+      "bytes": 70260
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q2_2.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w9_q3.mp3",
+      "bytes": 55213
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w9_q3_a.mp3",
+      "bytes": 25538
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w9_q3_b.mp3",
+      "bytes": 20523
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w9_q3_c.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w9_q3_d.mp3",
+      "bytes": 30972
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w9_q3.mp3",
+      "bytes": 95337
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q3_1.mp3",
+      "bytes": 62736
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q3_2.mp3",
+      "bytes": 46436
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w9_q4.mp3",
+      "bytes": 74439
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w9_q4_a.mp3",
+      "bytes": 71096
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w9_q4_b.mp3",
+      "bytes": 39749
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w9_q4_c.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w9_q4_d.mp3",
+      "bytes": 35151
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q4_1.mp3",
+      "bytes": 96173
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w9_q4.mp3",
+      "bytes": 93247
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w9_q5.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q4_2.mp3",
+      "bytes": 84470
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w9_q5_b.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w9_q5_a.mp3",
+      "bytes": 93247
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w9_q5_c.mp3",
+      "bytes": 26374
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w9_q5_d.mp3",
+      "bytes": 36823
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q5_1.mp3",
+      "bytes": 56049
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w9_q5.mp3",
+      "bytes": 89486
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w9_q5_2.mp3",
+      "bytes": 78201
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w10_q1.mp3",
+      "bytes": 74439
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w10_q1.mp3",
+      "bytes": 116235
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q1_1.mp3",
+      "bytes": 107876
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w10_q2.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q1_2.mp3",
+      "bytes": 127520
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w10_q2_b.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w10_q2_a.mp3",
+      "bytes": 124594
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w10_q2_c.mp3",
+      "bytes": 53959
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w10_q2_d.mp3",
+      "bytes": 44346
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q2_1.mp3",
+      "bytes": 79037
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w10_q2.mp3",
+      "bytes": 150508
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q2_2.mp3",
+      "bytes": 141313
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w10_q3.mp3",
+      "bytes": 108712
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w10_q3.mp3",
+      "bytes": 111220
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q3_1.mp3",
+      "bytes": 118325
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q3_2.mp3",
+      "bytes": 90322
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w10_q4.mp3",
+      "bytes": 87814
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w10_q4_a.mp3",
+      "bytes": 117907
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_opt_b",
+      "publicPath": "/audio/while-loop/practice/option_w10_q4_b.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w10_q4_c.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w10_q4_d.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q4_1.mp3",
+      "bytes": 52287
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w10_q4.mp3",
+      "bytes": 105786
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q4_2.mp3",
+      "bytes": 84470
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_prompt",
+      "publicPath": "/audio/while-loop/practice/question_w10_q5.mp3",
+      "bytes": 101189
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_opt_a",
+      "publicPath": "/audio/while-loop/practice/option_w10_q5_a.mp3",
+      "bytes": 27628
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_opt_c",
+      "publicPath": "/audio/while-loop/practice/option_w10_q5_c.mp3",
+      "bytes": 18015
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_opt_d",
+      "publicPath": "/audio/while-loop/practice/option_w10_q5_d.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_explanation",
+      "publicPath": "/audio/while-loop/practice/explanation_w10_q5.mp3",
+      "bytes": 117907
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_hint_1",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q5_1.mp3",
+      "bytes": 98263
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_hint_2",
+      "publicPath": "/audio/while-loop/practice/hint_w10_q5_2.mp3",
+      "bytes": 84888
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_wonder_correct",
+      "publicPath": "/audio/while-loop/practice/feedback_wonder_correct.mp3",
+      "bytes": 91576
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_wonder_wrong",
+      "publicPath": "/audio/while-loop/practice/feedback_wonder_wrong.mp3",
+      "bytes": 87814
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_correct",
+      "publicPath": "/audio/while-loop/practice/feedback_practice_correct.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_boss_hit",
+      "publicPath": "/audio/while-loop/practice/feedback_practice_boss_hit.mp3",
+      "bytes": 71096
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_wrong",
+      "publicPath": "/audio/while-loop/practice/feedback_practice_wrong.mp3",
+      "bytes": 81127
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_timeout",
+      "publicPath": "/audio/while-loop/practice/feedback_practice_timeout.mp3",
+      "bytes": 71514
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_streak_3",
+      "publicPath": "/audio/while-loop/practice/feedback_practice_streak_3.mp3",
+      "bytes": 55213
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_streak_5",
+      "publicPath": "/audio/while-loop/practice/feedback_practice_streak_5.mp3",
+      "bytes": 61065
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_out_of_hearts",
+      "publicPath": "/audio/while-loop/practice/feedback_practice_out_of_hearts.mp3",
+      "bytes": 77783
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_completion_world_completed",
+      "publicPath": "/audio/while-loop/practice/feedback_completion_world_completed.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_achievement_boss_victory",
+      "publicPath": "/audio/while-loop/practice/feedback_achievement_boss_victory.mp3",
+      "bytes": 91158
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_reflect_recap_correct",
+      "publicPath": "/audio/while-loop/practice/feedback_reflect_recap_correct.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_reflect_recap_wrong",
+      "publicPath": "/audio/while-loop/practice/feedback_reflect_recap_wrong.mp3",
+      "bytes": 91158
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "practice",
+      "contentId": "feedback_reflect_done",
+      "publicPath": "/audio/while-loop/practice/feedback_reflect_done.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_recap_1.mp3",
+      "bytes": 33897
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_opt_a",
+      "publicPath": "/audio/while-loop/reflect/option_recap_1_a.mp3",
+      "bytes": 35151
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_opt_b",
+      "publicPath": "/audio/while-loop/reflect/option_recap_1_b.mp3",
+      "bytes": 35987
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_opt_c",
+      "publicPath": "/audio/while-loop/reflect/option_recap_1_c.mp3",
+      "bytes": 36823
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_recap_2.mp3",
+      "bytes": 59811
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_opt_a",
+      "publicPath": "/audio/while-loop/reflect/option_recap_2_a.mp3",
+      "bytes": 35987
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_opt_b",
+      "publicPath": "/audio/while-loop/reflect/option_recap_2_b.mp3",
+      "bytes": 38913
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_opt_c",
+      "publicPath": "/audio/while-loop/reflect/option_recap_2_c.mp3",
+      "bytes": 33897
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_3_opt_a",
+      "publicPath": "/audio/while-loop/reflect/option_recap_3_a.mp3",
+      "bytes": 64826
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_3_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_recap_3.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_3_opt_b",
+      "publicPath": "/audio/while-loop/reflect/option_recap_3_b.mp3",
+      "bytes": 36823
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_3_opt_c",
+      "publicPath": "/audio/while-loop/reflect/option_recap_3_c.mp3",
+      "bytes": 52287
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_4_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_recap_4.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_4_opt_a",
+      "publicPath": "/audio/while-loop/reflect/option_recap_4_a.mp3",
+      "bytes": 18851
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_4_opt_b",
+      "publicPath": "/audio/while-loop/reflect/option_recap_4_b.mp3",
+      "bytes": 28464
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_4_opt_c",
+      "publicPath": "/audio/while-loop/reflect/option_recap_4_c.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_recap_5.mp3",
+      "bytes": 53959
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_opt_a",
+      "publicPath": "/audio/while-loop/reflect/option_recap_5_a.mp3",
+      "bytes": 42674
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_opt_b",
+      "publicPath": "/audio/while-loop/reflect/option_recap_5_b.mp3",
+      "bytes": 41003
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_opt_c",
+      "publicPath": "/audio/while-loop/reflect/option_recap_5_c.mp3",
+      "bytes": 24702
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_recap_6.mp3",
+      "bytes": 112474
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_opt_a",
+      "publicPath": "/audio/while-loop/reflect/option_recap_6_a.mp3",
+      "bytes": 76947
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_opt_b",
+      "publicPath": "/audio/while-loop/reflect/option_recap_6_b.mp3",
+      "bytes": 30136
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_opt_c",
+      "publicPath": "/audio/while-loop/reflect/option_recap_6_c.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_7_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_recap_7.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_7_opt_a",
+      "publicPath": "/audio/while-loop/reflect/option_recap_7_a.mp3",
+      "bytes": 28464
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_7_opt_b",
+      "publicPath": "/audio/while-loop/reflect/option_recap_7_b.mp3",
+      "bytes": 81963
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_7_opt_c",
+      "publicPath": "/audio/while-loop/reflect/option_recap_7_c.mp3",
+      "bytes": 36823
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_8_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_recap_8.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_8_opt_b",
+      "publicPath": "/audio/while-loop/reflect/option_recap_8_b.mp3",
+      "bytes": 38913
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_8_opt_a",
+      "publicPath": "/audio/while-loop/reflect/option_recap_8_a.mp3",
+      "bytes": 71514
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "recap_8_opt_c",
+      "publicPath": "/audio/while-loop/reflect/option_recap_8_c.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "final_challenge_prompt",
+      "publicPath": "/audio/while-loop/reflect/question_final_challenge.mp3",
+      "bytes": 101189
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "intro",
+      "contentId": "intro_mission",
+      "publicPath": "/audio/for-loop/intro/instruction_01.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "while-loop",
+      "phase": "reflect",
+      "contentId": "final_challenge_explanation",
+      "publicPath": "/audio/while-loop/reflect/explanation_final_challenge.mp3",
+      "bytes": 198155
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_1_intro",
+      "publicPath": "/audio/for-loop/wonder/instruction_01.mp3",
+      "bytes": 134207
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_1_reveal",
+      "publicPath": "/audio/for-loop/wonder/explanation_01.mp3",
+      "bytes": 141313
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_2_intro",
+      "publicPath": "/audio/for-loop/wonder/instruction_02.mp3",
+      "bytes": 115399
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_2_reveal",
+      "publicPath": "/audio/for-loop/wonder/explanation_02.mp3",
+      "bytes": 133372
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_3_intro",
+      "publicPath": "/audio/for-loop/wonder/instruction_03.mp3",
+      "bytes": 140895
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_3_reveal",
+      "publicPath": "/audio/for-loop/wonder/explanation_03.mp3",
+      "bytes": 132536
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_4_intro",
+      "publicPath": "/audio/for-loop/wonder/instruction_04.mp3",
+      "bytes": 148000
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_4_reveal",
+      "publicPath": "/audio/for-loop/wonder/explanation_04.mp3",
+      "bytes": 132536
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_5_intro",
+      "publicPath": "/audio/for-loop/wonder/instruction_05.mp3",
+      "bytes": 117071
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_5_reveal",
+      "publicPath": "/audio/for-loop/wonder/explanation_05.mp3",
+      "bytes": 183109
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_6_intro",
+      "publicPath": "/audio/for-loop/wonder/instruction_06.mp3",
+      "bytes": 114145
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "wonder",
+      "contentId": "wonder_6_reveal",
+      "publicPath": "/audio/for-loop/wonder/explanation_06.mp3",
+      "bytes": 85724
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_1_bubble",
+      "publicPath": "/audio/for-loop/story/story_dialogue_01.mp3",
+      "bytes": 61065
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_1_body",
+      "publicPath": "/audio/for-loop/story/story_scene_01.mp3",
+      "bytes": 146746
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_2_body",
+      "publicPath": "/audio/for-loop/story/story_scene_02.mp3",
+      "bytes": 123758
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_2_bubble",
+      "publicPath": "/audio/for-loop/story/story_dialogue_02.mp3",
+      "bytes": 67752
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_3_bubble",
+      "publicPath": "/audio/for-loop/story/story_dialogue_03.mp3",
+      "bytes": 97009
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_3_body",
+      "publicPath": "/audio/for-loop/story/story_scene_03.mp3",
+      "bytes": 171406
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_4_body",
+      "publicPath": "/audio/for-loop/story/story_scene_04.mp3",
+      "bytes": 155523
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_4_bubble",
+      "publicPath": "/audio/for-loop/story/story_dialogue_04.mp3",
+      "bytes": 53959
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_5_bubble",
+      "publicPath": "/audio/for-loop/story/story_dialogue_05.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_5_body",
+      "publicPath": "/audio/for-loop/story/story_scene_05.mp3",
+      "bytes": 147582
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_6_bubble",
+      "publicPath": "/audio/for-loop/story/story_dialogue_06.mp3",
+      "bytes": 66498
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_6_body",
+      "publicPath": "/audio/for-loop/story/story_scene_06.mp3",
+      "bytes": 120833
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_7_bubble",
+      "publicPath": "/audio/for-loop/story/story_dialogue_07.mp3",
+      "bytes": 64826
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_7_body",
+      "publicPath": "/audio/for-loop/story/story_scene_07.mp3",
+      "bytes": 122923
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_8_bubble",
+      "publicPath": "/audio/for-loop/story/story_dialogue_08.mp3",
+      "bytes": 73185
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "slide_8_body",
+      "publicPath": "/audio/for-loop/story/story_scene_08.mp3",
+      "bytes": 146746
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_1_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_01.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_1_main",
+      "publicPath": "/audio/for-loop/story/explanation_01.mp3",
+      "bytes": 270044
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_1_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_01_a.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_1_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_01_b.mp3",
+      "bytes": 44764
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_1_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_01_c.mp3",
+      "bytes": 54377
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_1_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_01.mp3",
+      "bytes": 125012
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_2_main",
+      "publicPath": "/audio/for-loop/story/explanation_02.mp3",
+      "bytes": 240369
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_2_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_02.mp3",
+      "bytes": 96173
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_2_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_02_a.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_2_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_02_b.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_2_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_02_c.mp3",
+      "bytes": 42674
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_2_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_02.mp3",
+      "bytes": 111638
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_3_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_03.mp3",
+      "bytes": 83634
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_3_main",
+      "publicPath": "/audio/for-loop/story/explanation_03.mp3",
+      "bytes": 356144
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_3_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_03_a.mp3",
+      "bytes": 55213
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_3_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_03_b.mp3",
+      "bytes": 53959
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_3_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_03_c.mp3",
+      "bytes": 38913
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_3_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_03.mp3",
+      "bytes": 119161
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_4_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_04.mp3",
+      "bytes": 93247
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_4_main",
+      "publicPath": "/audio/for-loop/story/explanation_04.mp3",
+      "bytes": 368683
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_4_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_04_a.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_4_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_04_b.mp3",
+      "bytes": 28464
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_4_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_04_c.mp3",
+      "bytes": 45600
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_4_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_04.mp3",
+      "bytes": 123758
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_5_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_05.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_5_main",
+      "publicPath": "/audio/for-loop/story/explanation_05.mp3",
+      "bytes": 214456
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_5_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_05_a.mp3",
+      "bytes": 20941
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_5_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_05_b.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_5_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_05_c.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_5_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_05.mp3",
+      "bytes": 74021
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_6_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_06.mp3",
+      "bytes": 44764
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_6_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_06_a.mp3",
+      "bytes": 18851
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_6_main",
+      "publicPath": "/audio/for-loop/story/explanation_06.mp3",
+      "bytes": 345277
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_6_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_06_b.mp3",
+      "bytes": 31390
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_6_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_06_c.mp3",
+      "bytes": 30136
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_6_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_06.mp3",
+      "bytes": 102025
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_7_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_07.mp3",
+      "bytes": 84888
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_7_main",
+      "publicPath": "/audio/for-loop/story/explanation_07.mp3",
+      "bytes": 237443
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_7_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_07_b.mp3",
+      "bytes": 15089
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_7_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_07_a.mp3",
+      "bytes": 35151
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_7_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_07_c.mp3",
+      "bytes": 15089
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_7_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_07.mp3",
+      "bytes": 94501
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_8_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_08.mp3",
+      "bytes": 90322
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_8_main",
+      "publicPath": "/audio/for-loop/story/explanation_08.mp3",
+      "bytes": 301391
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_8_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_08_a.mp3",
+      "bytes": 13835
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_8_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_08_b.mp3",
+      "bytes": 13835
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_8_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_08_c.mp3",
+      "bytes": 11327
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_8_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_08.mp3",
+      "bytes": 86560
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_9_main",
+      "publicPath": "/audio/for-loop/story/explanation_09.mp3",
+      "bytes": 241623
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_9_check_q",
+      "publicPath": "/audio/for-loop/story/question_lesson_09.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_9_check_opt_a",
+      "publicPath": "/audio/for-loop/story/option_lesson_09_a.mp3",
+      "bytes": 64408
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_9_check_opt_b",
+      "publicPath": "/audio/for-loop/story/option_lesson_09_b.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_9_check_opt_c",
+      "publicPath": "/audio/for-loop/story/option_lesson_09_c.mp3",
+      "bytes": 31390
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "story",
+      "contentId": "lesson_9_check_fb",
+      "publicPath": "/audio/for-loop/story/feedback_lesson_09.mp3",
+      "bytes": 127520
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "simulate",
+      "contentId": "station_cupcake_collector",
+      "publicPath": "/audio/for-loop/simulate/instruction_station_01.mp3",
+      "bytes": 66498
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "simulate",
+      "contentId": "station_box_packer",
+      "publicPath": "/audio/for-loop/simulate/instruction_station_02.mp3",
+      "bytes": 64826
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "simulate",
+      "contentId": "station_delivery_counter",
+      "publicPath": "/audio/for-loop/simulate/instruction_station_03.mp3",
+      "bytes": 74439
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "simulate",
+      "contentId": "project_label_printer",
+      "publicPath": "/audio/for-loop/simulate/instruction_project_01.mp3",
+      "bytes": 152598
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "simulate",
+      "contentId": "project_party_packager",
+      "publicPath": "/audio/for-loop/simulate/instruction_project_02.mp3",
+      "bytes": 156359
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "simulate",
+      "contentId": "project_tray_multiplier",
+      "publicPath": "/audio/for-loop/simulate/instruction_project_03.mp3",
+      "bytes": 123758
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w1_q1.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w1_q1_a.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w1_q1_b.mp3",
+      "bytes": 36823
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w1_q1_c.mp3",
+      "bytes": 39749
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w1_q1_d.mp3",
+      "bytes": 39749
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w1_q1.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q1_1.mp3",
+      "bytes": 66498
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q1_2.mp3",
+      "bytes": 71096
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w1_q2.mp3",
+      "bytes": 81963
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w1_q2_a.mp3",
+      "bytes": 15089
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w1_q2_b.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w1_q2_c.mp3",
+      "bytes": 12163
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w1_q2_d.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w1_q2.mp3",
+      "bytes": 81963
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q2_1.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q2_2.mp3",
+      "bytes": 51034
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w1_q3.mp3",
+      "bytes": 110384
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w1_q3_a.mp3",
+      "bytes": 70260
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w1_q3_b.mp3",
+      "bytes": 41003
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w1_q3_c.mp3",
+      "bytes": 45600
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w1_q3_d.mp3",
+      "bytes": 38913
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w1_q3.mp3",
+      "bytes": 86560
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q3_1.mp3",
+      "bytes": 62736
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q3_2.mp3",
+      "bytes": 61901
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w1_q4.mp3",
+      "bytes": 67752
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w1_q4_b.mp3",
+      "bytes": 15925
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w1_q4_c.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w1_q4_d.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w1_q4.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q4_1.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q4_2.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w1_q5.mp3",
+      "bytes": 76111
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w1_q5_a.mp3",
+      "bytes": 64826
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w1_q5_b.mp3",
+      "bytes": 41838
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w1_q5_c.mp3",
+      "bytes": 28464
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w1_q5_d.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w1_q5.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q5_1.mp3",
+      "bytes": 55213
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w1_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w1_q5_2.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w2_q1.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w2_q1_a.mp3",
+      "bytes": 15089
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w2_q1_b.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w2_q1_c.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w2_q1_d.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w2_q1.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q1_1.mp3",
+      "bytes": 41838
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q1_2.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w2_q2.mp3",
+      "bytes": 38077
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w2_q2_a.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w2_q2_b.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w2_q2_c.mp3",
+      "bytes": 30972
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w2_q2_d.mp3",
+      "bytes": 21776
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q2_1.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w2_q2.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q2_2.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w2_q3.mp3",
+      "bytes": 90322
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w2_q3_a.mp3",
+      "bytes": 10910
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w2_q3_b.mp3",
+      "bytes": 14253
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w2_q3_d.mp3",
+      "bytes": 9238
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w2_q3.mp3",
+      "bytes": 53959
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q3_1.mp3",
+      "bytes": 50198
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q3_2.mp3",
+      "bytes": 43510
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w2_q4_a.mp3",
+      "bytes": 15925
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w2_q4.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w2_q4_b.mp3",
+      "bytes": 15089
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w2_q4_c.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w2_q4_d.mp3",
+      "bytes": 18851
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w2_q4.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q4_1.mp3",
+      "bytes": 65662
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q4_2.mp3",
+      "bytes": 47690
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w2_q5.mp3",
+      "bytes": 90322
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w2_q5_a.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w2_q5_b.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w2_q5_c.mp3",
+      "bytes": 27628
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w2_q5_d.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w2_q5.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q5_1.mp3",
+      "bytes": 44764
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w2_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w2_q5_2.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w3_q1_b.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w3_q1.mp3",
+      "bytes": 62736
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w3_q1_d.mp3",
+      "bytes": 33897
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w3_q1.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q1_1.mp3",
+      "bytes": 49362
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q1_2.mp3",
+      "bytes": 61901
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w3_q2.mp3",
+      "bytes": 71514
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w3_q2.mp3",
+      "bytes": 145910
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q2_1.mp3",
+      "bytes": 58975
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q2_2.mp3",
+      "bytes": 66498
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w3_q3.mp3",
+      "bytes": 41003
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w3_q3_a.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w3_q3_c.mp3",
+      "bytes": 30136
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w3_q3_b.mp3",
+      "bytes": 25538
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w3_q3_d.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w3_q3.mp3",
+      "bytes": 104950
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q3_1.mp3",
+      "bytes": 64408
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q3_2.mp3",
+      "bytes": 75275
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w3_q4.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w3_q4_a.mp3",
+      "bytes": 24702
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w3_q4_b.mp3",
+      "bytes": 33897
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w3_q4_c.mp3",
+      "bytes": 25538
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w3_q4_d.mp3",
+      "bytes": 13835
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w3_q4.mp3",
+      "bytes": 78201
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q4_1.mp3",
+      "bytes": 37659
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q4_2.mp3",
+      "bytes": 52287
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w3_q5.mp3",
+      "bytes": 44764
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w3_q5_a.mp3",
+      "bytes": 90322
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w3_q5_b.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w3_q5_c.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w3_q5_d.mp3",
+      "bytes": 46436
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w3_q5.mp3",
+      "bytes": 67334
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q5_1.mp3",
+      "bytes": 47690
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w3_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w3_q5_2.mp3",
+      "bytes": 64408
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w4_q1_d.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w4_q1.mp3",
+      "bytes": 102025
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q1_1.mp3",
+      "bytes": 44346
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w4_q1.mp3",
+      "bytes": 81127
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q1_2.mp3",
+      "bytes": 33897
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w4_q2.mp3",
+      "bytes": 42674
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w4_q2_a.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w4_q2_b.mp3",
+      "bytes": 44346
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w4_q2_c.mp3",
+      "bytes": 70260
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w4_q2_d.mp3",
+      "bytes": 23448
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q2_1.mp3",
+      "bytes": 54377
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w4_q2.mp3",
+      "bytes": 92412
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q2_2.mp3",
+      "bytes": 37659
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w4_q3.mp3",
+      "bytes": 43510
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w4_q3_a.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w4_q3_b.mp3",
+      "bytes": 20523
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q3_1.mp3",
+      "bytes": 46436
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w4_q3.mp3",
+      "bytes": 94501
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q3_2.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w4_q4.mp3",
+      "bytes": 99099
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w4_q4.mp3",
+      "bytes": 70260
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q4_1.mp3",
+      "bytes": 76947
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q4_2.mp3",
+      "bytes": 61065
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w4_q5.mp3",
+      "bytes": 106622
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w4_q5_a.mp3",
+      "bytes": 52287
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w4_q5_b.mp3",
+      "bytes": 29300
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w4_q5_c.mp3",
+      "bytes": 27628
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w4_q5_d.mp3",
+      "bytes": 31390
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q5_1.mp3",
+      "bytes": 53959
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w4_q5.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w5_q1.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w4_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w4_q5_2.mp3",
+      "bytes": 47690
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w5_q1_a.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w5_q1_b.mp3",
+      "bytes": 19687
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w5_q1_c.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w5_q1_d.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w5_q1.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q1_1.mp3",
+      "bytes": 64826
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w5_q2.mp3",
+      "bytes": 32225
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q1_2.mp3",
+      "bytes": 54377
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w5_q2_a.mp3",
+      "bytes": 13835
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w5_q2_b.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w5_q2_c.mp3",
+      "bytes": 15089
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w5_q2_d.mp3",
+      "bytes": 10074
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q2_1.mp3",
+      "bytes": 42674
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w5_q2.mp3",
+      "bytes": 84888
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q2_2.mp3",
+      "bytes": 57721
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w5_q3.mp3",
+      "bytes": 67752
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w5_q3_a.mp3",
+      "bytes": 15925
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w5_q3_b.mp3",
+      "bytes": 10074
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w5_q3_c.mp3",
+      "bytes": 11327
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w5_q3_d.mp3",
+      "bytes": 14253
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w5_q3.mp3",
+      "bytes": 85724
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q3_1.mp3",
+      "bytes": 87396
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q3_2.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w5_q4.mp3",
+      "bytes": 26374
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w5_q4_a.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w5_q4_b.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w5_q4_d.mp3",
+      "bytes": 7566
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w5_q4.mp3",
+      "bytes": 79873
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q4_1.mp3",
+      "bytes": 41838
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q4_2.mp3",
+      "bytes": 90322
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w5_q5.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w5_q5_a.mp3",
+      "bytes": 49362
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w5_q5_b.mp3",
+      "bytes": 25538
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w5_q5_c.mp3",
+      "bytes": 38077
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w5_q5_d.mp3",
+      "bytes": 15925
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q5_1.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w5_q5_2.mp3",
+      "bytes": 68588
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w5_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w5_q5.mp3",
+      "bytes": 78201
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w6_q1_a.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w6_q1.mp3",
+      "bytes": 52287
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w6_q1_b.mp3",
+      "bytes": 13835
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w6_q1_c.mp3",
+      "bytes": 13835
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w6_q1.mp3",
+      "bytes": 39749
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q1_1.mp3",
+      "bytes": 24702
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q1_2.mp3",
+      "bytes": 71096
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w6_q2.mp3",
+      "bytes": 58975
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q2_1.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w6_q2.mp3",
+      "bytes": 94083
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w6_q3.mp3",
+      "bytes": 46436
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q2_2.mp3",
+      "bytes": 79873
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w6_q3.mp3",
+      "bytes": 54377
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q3_1.mp3",
+      "bytes": 45600
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w6_q4.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q3_2.mp3",
+      "bytes": 61901
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w6_q4_a.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w6_q4_b.mp3",
+      "bytes": 30136
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w6_q4_c.mp3",
+      "bytes": 19687
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w6_q4_d.mp3",
+      "bytes": 27628
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w6_q4.mp3",
+      "bytes": 81127
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q4_1.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q4_2.mp3",
+      "bytes": 75275
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w6_q5.mp3",
+      "bytes": 115399
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w6_q5_a.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w6_q5_b.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w6_q5_c.mp3",
+      "bytes": 18851
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w6_q5_d.mp3",
+      "bytes": 20523
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w6_q5.mp3",
+      "bytes": 87814
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q5_1.mp3",
+      "bytes": 38077
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w6_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w6_q5_2.mp3",
+      "bytes": 57721
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w7_q1.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q1_1.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w7_q1.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q1_2.mp3",
+      "bytes": 58975
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w7_q2.mp3",
+      "bytes": 87396
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w7_q2_b.mp3",
+      "bytes": 10074
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w7_q2.mp3",
+      "bytes": 76111
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q2_1.mp3",
+      "bytes": 45600
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q2_2.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w7_q3.mp3",
+      "bytes": 59811
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w7_q3_c.mp3",
+      "bytes": 11327
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w7_q3.mp3",
+      "bytes": 75275
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q3_1.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w7_q4.mp3",
+      "bytes": 39749
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q3_2.mp3",
+      "bytes": 41003
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w7_q4_b.mp3",
+      "bytes": 30972
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w7_q4_a.mp3",
+      "bytes": 87396
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w7_q4_c.mp3",
+      "bytes": 41838
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w7_q4_d.mp3",
+      "bytes": 41838
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q4_1.mp3",
+      "bytes": 40585
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w7_q4.mp3",
+      "bytes": 87396
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w7_q5.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q4_2.mp3",
+      "bytes": 91158
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w7_q5_c.mp3",
+      "bytes": 16761
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w7_q5_b.mp3",
+      "bytes": 17597
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w7_q5_d.mp3",
+      "bytes": 24702
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w7_q5.mp3",
+      "bytes": 85724
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q5_1.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w7_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w7_q5_2.mp3",
+      "bytes": 61065
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w8_q1.mp3",
+      "bytes": 92412
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w8_q1.mp3",
+      "bytes": 94501
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q1_1.mp3",
+      "bytes": 47690
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q1_2.mp3",
+      "bytes": 75275
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w8_q2.mp3",
+      "bytes": 77783
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w8_q2.mp3",
+      "bytes": 95337
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q2_1.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w8_q3.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q2_2.mp3",
+      "bytes": 119997
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w8_q3.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q3_1.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q3_2.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w8_q4.mp3",
+      "bytes": 58139
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q4_1.mp3",
+      "bytes": 38913
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w8_q4.mp3",
+      "bytes": 84888
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w8_q5.mp3",
+      "bytes": 61065
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q4_2.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w8_q5.mp3",
+      "bytes": 93247
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q5_1.mp3",
+      "bytes": 84470
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w8_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w8_q5_2.mp3",
+      "bytes": 56049
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w9_q1.mp3",
+      "bytes": 51452
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w9_q1_a.mp3",
+      "bytes": 72350
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w9_q1_b.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w9_q1_c.mp3",
+      "bytes": 107458
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w9_q1_d.mp3",
+      "bytes": 27210
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q1_2.mp3",
+      "bytes": 33061
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w9_q1.mp3",
+      "bytes": 69424
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w9_q2.mp3",
+      "bytes": 66498
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w9_q2_a.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w9_q2_b.mp3",
+      "bytes": 9238
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w9_q2_c.mp3",
+      "bytes": 7566
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w9_q2.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w9_q2_d.mp3",
+      "bytes": 9238
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q2_1.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q2_2.mp3",
+      "bytes": 44764
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w9_q3_a.mp3",
+      "bytes": 24702
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w9_q3.mp3",
+      "bytes": 91576
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w9_q3_b.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w9_q3_c.mp3",
+      "bytes": 15089
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w9_q3.mp3",
+      "bytes": 84888
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q3_1.mp3",
+      "bytes": 56049
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q3_2.mp3",
+      "bytes": 61065
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w9_q4.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w9_q4_a.mp3",
+      "bytes": 8402
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w9_q4_c.mp3",
+      "bytes": 10074
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w9_q4_d.mp3",
+      "bytes": 12163
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w9_q4.mp3",
+      "bytes": 67752
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q4_2.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q4_1.mp3",
+      "bytes": 84888
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w9_q5_b.mp3",
+      "bytes": 7148
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w9_q5.mp3",
+      "bytes": 142149
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w9_q5_c.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w9_q5_d.mp3",
+      "bytes": 12163
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w9_q5.mp3",
+      "bytes": 81963
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q5_1.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w9_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w9_q5_2.mp3",
+      "bytes": 60647
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w10_q1.mp3",
+      "bytes": 58975
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w10_q1_b.mp3",
+      "bytes": 12163
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w10_q1_c.mp3",
+      "bytes": 12999
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w10_q1.mp3",
+      "bytes": 56049
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q1_1.mp3",
+      "bytes": 52287
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q1_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q1_2.mp3",
+      "bytes": 29300
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w10_q2_a.mp3",
+      "bytes": 10074
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w10_q2.mp3",
+      "bytes": 126684
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w10_q2.mp3",
+      "bytes": 102025
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q2_1.mp3",
+      "bytes": 78201
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q2_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q2_2.mp3",
+      "bytes": 71514
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w10_q3.mp3",
+      "bytes": 64826
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w10_q3_a.mp3",
+      "bytes": 36823
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w10_q3_b.mp3",
+      "bytes": 29300
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w10_q3_c.mp3",
+      "bytes": 26374
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w10_q3_d.mp3",
+      "bytes": 33897
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w10_q3.mp3",
+      "bytes": 71514
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q3_1.mp3",
+      "bytes": 88650
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q3_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q3_2.mp3",
+      "bytes": 30972
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w10_q4.mp3",
+      "bytes": 81963
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w10_q4.mp3",
+      "bytes": 91576
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q4_1.mp3",
+      "bytes": 91576
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q4_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q4_2.mp3",
+      "bytes": 91158
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_prompt",
+      "publicPath": "/audio/for-loop/practice/question_w10_q5.mp3",
+      "bytes": 97845
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_opt_a",
+      "publicPath": "/audio/for-loop/practice/option_w10_q5_a.mp3",
+      "bytes": 82798
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_opt_b",
+      "publicPath": "/audio/for-loop/practice/option_w10_q5_b.mp3",
+      "bytes": 46436
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_opt_c",
+      "publicPath": "/audio/for-loop/practice/option_w10_q5_c.mp3",
+      "bytes": 47272
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_opt_d",
+      "publicPath": "/audio/for-loop/practice/option_w10_q5_d.mp3",
+      "bytes": 37659
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_explanation",
+      "publicPath": "/audio/for-loop/practice/explanation_w10_q5.mp3",
+      "bytes": 98263
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_hint_1",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q5_1.mp3",
+      "bytes": 67752
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "w10_q5_hint_2",
+      "publicPath": "/audio/for-loop/practice/hint_w10_q5_2.mp3",
+      "bytes": 102861
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_wonder_correct",
+      "publicPath": "/audio/for-loop/practice/feedback_wonder_correct.mp3",
+      "bytes": 94083
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_wonder_wrong",
+      "publicPath": "/audio/for-loop/practice/feedback_wonder_wrong.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_correct",
+      "publicPath": "/audio/for-loop/practice/feedback_practice_correct.mp3",
+      "bytes": 58975
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_boss_hit",
+      "publicPath": "/audio/for-loop/practice/feedback_practice_boss_hit.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_wrong",
+      "publicPath": "/audio/for-loop/practice/feedback_practice_wrong.mp3",
+      "bytes": 85724
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_timeout",
+      "publicPath": "/audio/for-loop/practice/feedback_practice_timeout.mp3",
+      "bytes": 73185
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_streak_3",
+      "publicPath": "/audio/for-loop/practice/feedback_practice_streak_3.mp3",
+      "bytes": 61065
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_streak_5",
+      "publicPath": "/audio/for-loop/practice/feedback_practice_streak_5.mp3",
+      "bytes": 54377
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_practice_out_of_hearts",
+      "publicPath": "/audio/for-loop/practice/feedback_practice_out_of_hearts.mp3",
+      "bytes": 83634
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_completion_world_completed",
+      "publicPath": "/audio/for-loop/practice/feedback_completion_world_completed.mp3",
+      "bytes": 63572
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_achievement_boss_victory",
+      "publicPath": "/audio/for-loop/practice/feedback_achievement_boss_victory.mp3",
+      "bytes": 86560
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_reflect_recap_correct",
+      "publicPath": "/audio/for-loop/practice/feedback_reflect_recap_correct.mp3",
+      "bytes": 55213
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_reflect_recap_wrong",
+      "publicPath": "/audio/for-loop/practice/feedback_reflect_recap_wrong.mp3",
+      "bytes": 76947
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "practice",
+      "contentId": "feedback_reflect_done",
+      "publicPath": "/audio/for-loop/practice/feedback_reflect_done.mp3",
+      "bytes": 93247
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_prompt",
+      "publicPath": "/audio/for-loop/reflect/question_recap_1.mp3",
+      "bytes": 44346
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_opt_a",
+      "publicPath": "/audio/for-loop/reflect/option_recap_1_a.mp3",
+      "bytes": 74021
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_opt_b",
+      "publicPath": "/audio/for-loop/reflect/option_recap_1_b.mp3",
+      "bytes": 48526
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_opt_c",
+      "publicPath": "/audio/for-loop/reflect/option_recap_1_c.mp3",
+      "bytes": 22612
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_prompt",
+      "publicPath": "/audio/for-loop/reflect/question_recap_2.mp3",
+      "bytes": 79037
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_1_explanation",
+      "publicPath": "/audio/for-loop/reflect/explanation_recap_1.mp3",
+      "bytes": 107458
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_opt_b",
+      "publicPath": "/audio/for-loop/reflect/option_recap_2_b.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_opt_a",
+      "publicPath": "/audio/for-loop/reflect/option_recap_2_a.mp3",
+      "bytes": 92412
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_opt_c",
+      "publicPath": "/audio/for-loop/reflect/option_recap_2_c.mp3",
+      "bytes": 41838
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_2_explanation",
+      "publicPath": "/audio/for-loop/reflect/explanation_recap_2.mp3",
+      "bytes": 103696
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_3_opt_a",
+      "publicPath": "/audio/for-loop/reflect/option_recap_3_a.mp3",
+      "bytes": 53123
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_3_prompt",
+      "publicPath": "/audio/for-loop/reflect/question_recap_3.mp3",
+      "bytes": 76947
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_3_opt_c",
+      "publicPath": "/audio/for-loop/reflect/option_recap_3_c.mp3",
+      "bytes": 18851
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_3_explanation",
+      "publicPath": "/audio/for-loop/reflect/explanation_recap_3.mp3",
+      "bytes": 108712
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_4_prompt",
+      "publicPath": "/audio/for-loop/reflect/question_recap_4.mp3",
+      "bytes": 61065
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_4_opt_b",
+      "publicPath": "/audio/for-loop/reflect/option_recap_4_b.mp3",
+      "bytes": 15925
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_4_opt_c",
+      "publicPath": "/audio/for-loop/reflect/option_recap_4_c.mp3",
+      "bytes": 24284
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_4_explanation",
+      "publicPath": "/audio/for-loop/reflect/explanation_recap_4.mp3",
+      "bytes": 74021
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_prompt",
+      "publicPath": "/audio/for-loop/reflect/question_recap_5.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_opt_a",
+      "publicPath": "/audio/for-loop/reflect/option_recap_5_a.mp3",
+      "bytes": 58975
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_opt_b",
+      "publicPath": "/audio/for-loop/reflect/option_recap_5_b.mp3",
+      "bytes": 38077
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_opt_c",
+      "publicPath": "/audio/for-loop/reflect/option_recap_5_c.mp3",
+      "bytes": 37659
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_5_explanation",
+      "publicPath": "/audio/for-loop/reflect/explanation_recap_5.mp3",
+      "bytes": 83634
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_prompt",
+      "publicPath": "/audio/for-loop/reflect/question_recap_6.mp3",
+      "bytes": 71514
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_opt_a",
+      "publicPath": "/audio/for-loop/reflect/option_recap_6_a.mp3",
+      "bytes": 80709
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_opt_b",
+      "publicPath": "/audio/for-loop/reflect/option_recap_6_b.mp3",
+      "bytes": 39749
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_opt_c",
+      "publicPath": "/audio/for-loop/reflect/option_recap_6_c.mp3",
+      "bytes": 56885
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "recap_6_explanation",
+      "publicPath": "/audio/for-loop/reflect/explanation_recap_6.mp3",
+      "bytes": 89486
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "final_challenge_prompt",
+      "publicPath": "/audio/for-loop/reflect/question_final_challenge.mp3",
+      "bytes": 168898
+    },
+    {
+      "moduleId": "for-loop",
+      "phase": "reflect",
+      "contentId": "final_challenge_explanation",
+      "publicPath": "/audio/for-loop/reflect/explanation_final_challenge.mp3",
+      "bytes": 146746
+    }
+  ],
+  "failed": [],
+  "abortedReason": null
+}

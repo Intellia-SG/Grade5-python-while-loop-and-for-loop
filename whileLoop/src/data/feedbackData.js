@@ -1,0 +1,16 @@
+export const CORE_FEEDBACK_MESSAGES = {
+  wonder_correct: 'Awesome discovery, Explorer! You uncovered another secret of the while loop!',
+  wonder_wrong: 'Ooh, look closely at what Byte and the machine are doing! Try testing another control!',
+  practice_correct: 'Spot on! Byte followed your while loop logic cleanly!',
+  practice_boss_hit: 'Direct hit! Your loop logic weakened the Infinite Loop Glitch!',
+  practice_wrong: 'Not quite yet — trace the variable, condition, and update step by step!',
+  practice_timeout: 'Time ran out on that round! Read the clue and trace the loop again.',
+  practice_streak_3: 'Three in a row! Your loop instincts are glowing!',
+  practice_streak_5: 'Five streak! You are mastering condition-based repetition!',
+  practice_out_of_hearts: 'Out of hearts for this run! Byte is recharging — try this level again!',
+  completion_world_completed: 'Level cleared! You earned new stars for the Loop Laboratory!',
+  achievement_boss_victory: 'Incredible! You defeated the Final Boss and unlocked the While Loop Master path!',
+  reflect_recap_correct: 'Right! You explained that while-loop concept clearly!',
+  reflect_recap_wrong: 'Good try! Think about when the condition is True or False and how the variable updates.',
+  reflect_done: 'Congratulations! You are officially a Grade 5 While Loop Master!',
+};
